@@ -1,0 +1,26 @@
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment
+.env
+
+# Cache
+.cache/
+
+# Vendor
+/vendor/
+
+# Node Modules
+/node_modules/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
